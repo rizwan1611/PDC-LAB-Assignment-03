@@ -7,3 +7,6 @@
 
 ## 2. Compiling nativempjdev.dll in Visual Studio
 - Created x64 Dynamic Library (.dll) project, added JNI C/H files, configured JDK and MS-MPI include/lib directories, linked msmpi.lib, and deployed to MPJ_HOME/lib.
+
+## 3. Cluster Daemon Administration
+- Managed daemons using mpjboot machines, mpjinfo, mpjclean machines, and mpjhalt machines.
