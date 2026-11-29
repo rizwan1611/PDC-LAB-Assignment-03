@@ -23,3 +23,4 @@ public class ScatterGatherDouble {
             sendData = new int[size * UNIT_SIZE];
             gatheredResult = new int[size * UNIT_SIZE];
             for (int i = 0; i < sendData.length; i++) { sendData[i] = i + 1; }
+            System.out.println("Root initial dataset: " + Arrays.toString(sendData));
