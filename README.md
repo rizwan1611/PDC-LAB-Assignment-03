@@ -2,3 +2,8 @@
 
 ## Overview
 Implementation and documentation of MPJ Express setup, cluster administration, point-to-point messaging, and collective operations.
+
+## Environment
+- JDK: Eclipse Adoptium JDK 1.8 (8u512)
+- Framework: MPJ Express v0.44
+- IDE: Eclipse IDE with MPJ Debugger Plugin
