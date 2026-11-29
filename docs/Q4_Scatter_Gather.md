@@ -12,3 +12,6 @@
 
 ## 4. MPJ Express v0.44 Multicore Buffer Note
 - Allocated non-null \sendData\ and \gatheredResult\ arrays across all ranks so \PureIntracomm.MST_Scatter\ unpacks buffers cleanly without \NullPointerException\.
+
+## 5. Verified Execution Output
+- Confirmed all 4 ranks double their local slices and root gathers \[2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32]\.
