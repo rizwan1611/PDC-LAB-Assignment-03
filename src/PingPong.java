@@ -1,3 +1,4 @@
 ﻿import mpi.*;
 
 /**
+ * Question 3: Two-process point-to-point Ping-Pong counter up to threshold 10.
