@@ -20,3 +20,7 @@ public class ScatterGatherDouble {
         int[] sendData = new int[size * UNIT_SIZE];
         int[] gatheredResult = new int[size * UNIT_SIZE];
         int[] recvChunk = new int[UNIT_SIZE];
+        if (rank == ROOT) {
+            for (int i = 0; i < sendData.length; i++) { sendData[i] = i + 1; }
+            System.out.println("Root initial dataset: " + Arrays.toString(sendData));
+        }
