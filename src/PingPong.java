@@ -15,3 +15,4 @@ public class PingPong {
             MPI.Finalize();
             return;
         }
+        int[] counter = new int[1];
