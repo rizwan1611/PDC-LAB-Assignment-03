@@ -28,3 +28,4 @@ public class ScatterGatherDouble {
         MPI.COMM_WORLD.Scatter(sendData, 0, UNIT_SIZE, MPI.INT, recvChunk, 0, UNIT_SIZE, MPI.INT, ROOT);
         for (int i = 0; i < UNIT_SIZE; i++) { recvChunk[i] *= 2; }
         System.out.println("Rank " + rank + " doubled chunk: " + Arrays.toString(recvChunk));
+        MPI.COMM_WORLD.Gather(recvChunk, 0, UNIT_SIZE, MPI.INT, gatheredResult, 0, UNIT_SIZE, MPI.INT, ROOT);
