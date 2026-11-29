@@ -7,3 +7,5 @@ public class HelloMPJ {
         int size = MPI.COMM_WORLD.Size();
         System.out.println("Hello from MPJ Process Rank " + rank + " of " + size);
         MPI.Finalize();
+    }
+}
