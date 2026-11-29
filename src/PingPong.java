@@ -16,3 +16,4 @@ public class PingPong {
             return;
         }
         int[] counter = new int[1];
+        counter[0] = 0;
