@@ -28,3 +28,4 @@ public class PingPong {
             } else if (rank == 1) {
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, TAG);
                 counter[0] += 1;
+                System.out.println("Process 1 incremented counter to " + counter[0] + " and sending back");
