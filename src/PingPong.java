@@ -23,3 +23,4 @@ public class PingPong {
             if (rank == 0) {
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, TAG);
                 System.out.println("Process 0 sent counter = " + counter[0] + " to Process 1");
+                MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, TAG);
