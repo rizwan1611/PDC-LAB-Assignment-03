@@ -4,3 +4,6 @@
 - niodev: Pure Java NIO TCP sockets.
 - hybdev: Shared memory intra-node + niodev inter-node.
 - native: JNI wrapper delegating to native C/C++ MPI libraries.
+
+## 2. Compiling nativempjdev.dll in Visual Studio
+- Created x64 Dynamic Library (.dll) project, added JNI C/H files, configured JDK and MS-MPI include/lib directories, linked msmpi.lib, and deployed to MPJ_HOME/lib.
