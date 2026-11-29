@@ -21,3 +21,4 @@ public class ScatterGatherDouble {
         int[] recvChunk = new int[UNIT_SIZE];
         if (rank == ROOT) {
             sendData = new int[size * UNIT_SIZE];
+            gatheredResult = new int[size * UNIT_SIZE];
