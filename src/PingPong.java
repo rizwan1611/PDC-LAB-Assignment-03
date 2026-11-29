@@ -21,3 +21,4 @@ public class PingPong {
         final int TAG = 100;
         while (counter[0] < LIMIT) {
             if (rank == 0) {
+                MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, TAG);
