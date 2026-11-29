@@ -10,3 +10,6 @@
 
 ## 3. Cluster Daemon Administration
 - Managed daemons using mpjboot machines, mpjinfo, mpjclean machines, and mpjhalt machines.
+
+## 4. JVM Memory, CLI Arguments, and Logging
+- Passed -Xmx/-Xms heap options via mpjrun, parsed user args from MPI.Init(args), and enabled DEBUG logging in scripts, log4j.properties, and wrapper.conf.
