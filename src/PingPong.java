@@ -18,3 +18,4 @@ public class PingPong {
         int[] counter = new int[1];
         counter[0] = 0;
         final int LIMIT = 10;
+        final int TAG = 100;
