@@ -13,3 +13,4 @@ public class PingPong {
                 System.out.println("Error: PingPong requires exactly 2 processes (-np 2).");
             }
             MPI.Finalize();
+            return;
