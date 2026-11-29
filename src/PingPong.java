@@ -19,3 +19,4 @@ public class PingPong {
         counter[0] = 0;
         final int LIMIT = 10;
         final int TAG = 100;
+        while (counter[0] < LIMIT) {
