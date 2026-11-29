@@ -6,3 +6,6 @@
 
 ## 2. Nine Mandatory Parameters
 - Documented sendbuf, sendoffset, sendcount, sendtype, recvbuf, recvoffset, recvcount, recvtype, and root.
+
+## 3. Four-Process Doubling Workflow
+- Root scatters 16 integers into chunks of 4, workers double elements in place, and root gathers the 16 doubled results.
