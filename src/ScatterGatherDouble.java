@@ -17,3 +17,4 @@ public class ScatterGatherDouble {
             return;
         }
         int[] sendData = null;
+        int[] gatheredResult = null;
