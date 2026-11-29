@@ -9,3 +9,6 @@
 
 ## 3. Four-Process Doubling Workflow
 - Root scatters 16 integers into chunks of 4, workers double elements in place, and root gathers the 16 doubled results.
+
+## 4. MPJ Express v0.44 Multicore Buffer Note
+- Allocated non-null \sendData\ and \gatheredResult\ arrays across all ranks so \PureIntracomm.MST_Scatter\ unpacks buffers cleanly without \NullPointerException\.
