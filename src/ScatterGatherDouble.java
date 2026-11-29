@@ -11,3 +11,4 @@ public class ScatterGatherDouble {
         int size = MPI.COMM_WORLD.Size();
         final int UNIT_SIZE = 4;
         final int ROOT = 0;
+        if (size != 4) {
