@@ -13,3 +13,6 @@ public class ScatterGatherDouble {
         final int ROOT = 0;
         if (size != 4) {
             if (rank == ROOT) { System.out.println("Error: Run with exactly 4 processes (-np 4)."); }
+            MPI.Finalize();
+            return;
+        }
