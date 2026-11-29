@@ -24,3 +24,6 @@ public class ScatterGatherDouble {
             for (int i = 0; i < sendData.length; i++) { sendData[i] = i + 1; }
             System.out.println("Root initial dataset: " + Arrays.toString(sendData));
         }
+        MPI.COMM_WORLD.Scatter(sendData, 0, UNIT_SIZE, MPI.INT, recvChunk, 0, UNIT_SIZE, MPI.INT, ROOT);
+        for (int i = 0; i < UNIT_SIZE; i++) { recvChunk[i] *= 2; }
+        System.out.println("Rank " + rank + " doubled chunk: " + Arrays.toString(recvChunk));
