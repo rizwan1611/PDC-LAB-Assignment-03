@@ -30,3 +30,9 @@ public class PingPong {
                 counter[0] += 1;
                 System.out.println("Process 1 incremented counter to " + counter[0] + " and sending back");
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, TAG);
+            }
+        }
+        if (rank == 0) { System.out.println("Threshold of " + LIMIT + " reached. Terminating cleanly."); }
+        MPI.Finalize();
+    }
+}
