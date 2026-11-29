@@ -17,3 +17,4 @@ public class ScatterGatherDouble {
             MPI.Finalize();
             return;
         }
+        int[] sendData = new int[size * UNIT_SIZE];
