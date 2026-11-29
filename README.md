@@ -7,3 +7,9 @@ Implementation and documentation of MPJ Express setup, cluster administration, p
 - JDK: Eclipse Adoptium JDK 1.8 (8u512)
 - Framework: MPJ Express v0.44
 - IDE: Eclipse IDE with MPJ Debugger Plugin
+
+## Project Structure
+- src/: Java MPI programs
+- config/: Cluster host configuration
+- docs/: Technical write-ups
+- screenshots/: Execution evidence
