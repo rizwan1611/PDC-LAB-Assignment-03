@@ -5,3 +5,4 @@
  */
 public class PingPong {
     public static void main(String[] args) throws MPIException {
+        MPI.Init(args);
