@@ -7,3 +7,7 @@
 ## 2. Project Build Path & Multicore Configuration
 - Linked mpj.jar to Classpath.
 - Configured MPJ Express Application with -np 4 and -dev multicore.
+
+## 3. Local JDWP Debugging Workflow
+- Enabled debug port 8000 under MPJ Parameters.
+- Inspected individual process threads using Step Into, Step Over, and Step Return.
