@@ -27,3 +27,4 @@ public class PingPong {
                 System.out.println("Process 0 received counter = " + counter[0] + " from Process 1");
             } else if (rank == 1) {
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, TAG);
+                counter[0] += 1;
