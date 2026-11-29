@@ -6,3 +6,4 @@ import java.util.Arrays;
  */
 public class ScatterGatherDouble {
     public static void main(String[] args) throws MPIException {
+        MPI.Init(args);
