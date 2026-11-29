@@ -8,3 +8,4 @@ public class ClusterConfigDemo {
         int size = MPI.COMM_WORLD.Size();
         long maxHeapMB = Runtime.getRuntime().maxMemory() / (1024 * 1024);
         System.out.println("Rank " + rank + "/" + size + " | Max JVM Heap: " + maxHeapMB + " MB | User Args: " + Arrays.toString(userArgs));
+        MPI.Finalize();
