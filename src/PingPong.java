@@ -4,3 +4,4 @@
  * Question 3: Two-process point-to-point Ping-Pong counter up to threshold 10.
  */
 public class PingPong {
+    public static void main(String[] args) throws MPIException {
