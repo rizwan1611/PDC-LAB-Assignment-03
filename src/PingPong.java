@@ -10,3 +10,4 @@ public class PingPong {
         int size = MPI.COMM_WORLD.Size();
         if (size != 2) {
             if (rank == 0) {
+                System.out.println("Error: PingPong requires exactly 2 processes (-np 2).");
