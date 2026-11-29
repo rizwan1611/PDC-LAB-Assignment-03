@@ -3,3 +3,4 @@ import java.util.Arrays;
 
 /**
  * Question 4: Scatters 16 integers across 4 ranks, doubles locally, and gathers results.
+ */
