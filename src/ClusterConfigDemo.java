@@ -10,3 +10,6 @@ public class ClusterConfigDemo {
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
         String node = MPI.Get_processor_name();
+        Runtime rt = Runtime.getRuntime();
+        long maxHeapMB = rt.maxMemory() / (1024 * 1024);
+        long totalHeapMB = rt.totalMemory() / (1024 * 1024);
