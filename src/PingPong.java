@@ -17,3 +17,4 @@ public class PingPong {
         final int LIMIT = 10;
         final int TAG = 100;
         double startTime = MPI.Wtime();
+        while (counter[0] < LIMIT) {
