@@ -27,3 +27,5 @@ public class ScatterGatherDouble {
             }
             System.out.println("Root initial dataset: " + Arrays.toString(sendData) + " (Sum: " + initialSum + ")");
         }
+        double t0 = MPI.Wtime();
+        MPI.COMM_WORLD.Scatter(sendData, 0, UNIT_SIZE, MPI.INT, recvChunk, 0, UNIT_SIZE, MPI.INT, ROOT);
