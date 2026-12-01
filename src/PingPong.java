@@ -30,3 +30,7 @@ public class PingPong {
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, TAG);
             }
         }
+        double totalMs = (MPI.Wtime() - startTime) * 1000.0;
+        if (rank == 0) {
+            System.out.printf("Threshold of %d reached in %.3f ms (Avg RTT: %.3f ms). Terminating cleanly.%n", LIMIT, totalMs, totalMs / LIMIT);
+        }
