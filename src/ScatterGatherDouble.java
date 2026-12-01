@@ -38,3 +38,6 @@ public class ScatterGatherDouble {
             System.out.println("Root gathered final result: " + Arrays.toString(gatheredResult) + " (Sum: " + gatheredSum + ", Verified: " + (gatheredSum == initialSum * 2) + ")");
             System.out.printf("Collective Scatter-Compute-Gather completed in %.3f ms%n", elapsedMs);
         }
+        MPI.Finalize();
+    }
+}
