@@ -15,3 +15,6 @@ public class ClusterConfigDemo {
         long totalHeapMB = rt.totalMemory() / (1024 * 1024);
         System.out.println("Rank " + rank + "/" + size + " [@" + node + "] | Max Heap: " + maxHeapMB + " MB (Init: " + totalHeapMB + " MB) | Args (" + userArgs.length + "): " + Arrays.toString(userArgs));
         MPI.COMM_WORLD.Barrier();
+        MPI.Finalize();
+    }
+}
