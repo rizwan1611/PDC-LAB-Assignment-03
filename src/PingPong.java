@@ -3,3 +3,8 @@ import mpi.*;
 /**
  * Question 3: Point-to-point Ping-Pong counter (0 to 10) with round-trip timing.
  */
+public class PingPong {
+    public static void main(String[] args) throws MPIException {
+        MPI.Init(args);
+        int rank = MPI.COMM_WORLD.Rank();
+        int size = MPI.COMM_WORLD.Size();
