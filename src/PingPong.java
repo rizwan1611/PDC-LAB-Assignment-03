@@ -13,3 +13,7 @@ public class PingPong {
             MPI.Finalize();
             return;
         }
+        int[] counter = new int[] { 0 };
+        final int LIMIT = 10;
+        final int TAG = 100;
+        double startTime = MPI.Wtime();
