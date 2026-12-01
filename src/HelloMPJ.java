@@ -5,3 +5,5 @@ import mpi.*;
  */
 public class HelloMPJ {
     public static void main(String[] args) throws MPIException {
+        MPI.Init(args);
+        double startTime = MPI.Wtime();
