@@ -34,3 +34,6 @@ public class PingPong {
         if (rank == 0) {
             System.out.printf("Threshold of %d reached in %.3f ms (Avg RTT: %.3f ms). Terminating cleanly.%n", LIMIT, totalMs, totalMs / LIMIT);
         }
+        MPI.Finalize();
+    }
+}
