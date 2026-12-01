@@ -23,3 +23,10 @@ public class PingPong {
                 System.out.println("Process 0 sent counter = " + counter[0] + " to Process 1");
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, TAG);
                 System.out.println("Process 0 received counter = " + counter[0] + " from Process 1");
+            } else if (rank == 1) {
+                MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, TAG);
+                counter[0] += 1;
+                System.out.println("Process 1 incremented counter to " + counter[0] + " and sending back");
+                MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, TAG);
+            }
+        }
