@@ -13,3 +13,7 @@ Implementation and documentation of MPJ Express setup, cluster administration, p
 - config/: Cluster host configuration
 - docs/: Technical write-ups
 - screenshots/: Execution evidence
+
+## Performance & Integrity Enhancements
+- Added \MPI.Wtime()\ latency measurements across Q1, Q3, and Q4.
+- Added hostname discovery (\MPI.Get_processor_name()\) and root checksum verification in Q4.
