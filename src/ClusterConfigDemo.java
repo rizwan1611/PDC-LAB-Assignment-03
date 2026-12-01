@@ -13,3 +13,4 @@ public class ClusterConfigDemo {
         Runtime rt = Runtime.getRuntime();
         long maxHeapMB = rt.maxMemory() / (1024 * 1024);
         long totalHeapMB = rt.totalMemory() / (1024 * 1024);
+        System.out.println("Rank " + rank + "/" + size + " [@" + node + "] | Max Heap: " + maxHeapMB + " MB (Init: " + totalHeapMB + " MB) | Args (" + userArgs.length + "): " + Arrays.toString(userArgs));
