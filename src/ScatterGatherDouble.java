@@ -32,3 +32,9 @@ public class ScatterGatherDouble {
         for (int i = 0; i < UNIT_SIZE; i++) { recvChunk[i] *= 2; }
         System.out.println("Rank " + rank + " doubled chunk: " + Arrays.toString(recvChunk));
         MPI.COMM_WORLD.Gather(recvChunk, 0, UNIT_SIZE, MPI.INT, gatheredResult, 0, UNIT_SIZE, MPI.INT, ROOT);
+        double elapsedMs = (MPI.Wtime() - t0) * 1000.0;
+        if (rank == ROOT) {
+            int gatheredSum = Arrays.stream(gatheredResult).sum();
+            System.out.println("Root gathered final result: " + Arrays.toString(gatheredResult) + " (Sum: " + gatheredSum + ", Verified: " + (gatheredSum == initialSum * 2) + ")");
+            System.out.printf("Collective Scatter-Compute-Gather completed in %.3f ms%n", elapsedMs);
+        }
